@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תפריט האירוע</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Heebo',sans-serif;
+    background:linear-gradient(to bottom,#f8fdff,#e6f6ff);
+    color:#1d3557;
+    line-height:1.8;
+}
+
+header{
+    text-align:center;
+    padding:70px 20px;
+    background:linear-gradient(135deg,#ffffff,#dff6ff);
+    box-shadow:0 4px 20px rgba(0,0,0,0.08);
+}
+
+header h1{
+    font-size:3rem;
+    color:#0077b6;
+}
+
+header p{
+    margin-top:10px;
+    color:#5a7184;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.category{
+    background:white;
+    border-radius:24px;
+    padding:30px;
+    margin-bottom:30px;
+    box-shadow:0 10px 30px rgba(0,119,182,0.08);
+    transition:0.3s;
+}
+
+.category:hover{
+    transform:translateY(-4px);
+}
+
+.category h2{
+    color:#0096c7;
+    margin-bottom:20px;
+    border-bottom:2px solid #caf0f8;
+    padding-bottom:10px;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    padding:8px 0;
+    border-bottom:1px solid #eef7fb;
+}
+
+li:last-child{
+    border:none;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#6c7a89;
+}
+
+.wave{
+    height:120px;
+    overflow:hidden;
+    line-height:0;
+}
+
+.wave svg{
+    display:block;
+    width:100%;
+    height:120px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🌊 תפריט האירוע</h1>
+    <p>ברוכים הבאים לחגיגה</p>
+</header>
+
+<div class="wave">
+<svg viewBox="0 0 500 150" preserveAspectRatio="none">
+<path d="M0,80 C150,150 350,0 500,80 L500,150 L0,150 Z"
+fill="#ffffff"></path>
+</svg>
+</div>
+
+<div class="container">
+
+    <div class="category">
+        <h2>🥖 שולחן פתיחה</h2>
+        <ul>
+            <li>פוקצ'ות ביתיות</li>
+            <li>לחמניות אישיות</li>
+            <li>לחמי מחמצת פרוסים</li>
+            <li>חלות</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>🧄 ממרחים</h2>
+        <ul>
+            <li>לאבנה עם שמן זית וזעתר</li>
+            <li>גבינת שמנת עם עשבי תיבול</li>
+            <li>טפנד זיתים</li>
+            <li>פסטו</li>
+            <li>מטבל פלפלים קלויים</li>
+            <li>טחינה</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>🥗 סלטים</h2>
+        <ul>
+            <li>סלט יווני עם פטה</li>
+            <li>סלט פסטה קר עם מוצרלה ועגבניות שרי</li>
+            <li>סלט קינואה עם חמוציות ושקדים</li>
+            <li>סלט קיסר עם קרוטונים בצד</li>
+            <li>סלט ירוקים עם אגסים, אגוזים וגבינה כחולה</li>
+            <li>סלט תפוחי אדמה עם עשבי תיבול</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>🥐 מאפים</h2>
+        <ul>
+            <li>קישים שונים (בטטה, בצל, פטריות, ברוקולי)</li>
+            <li>בורקס גבינה</li>
+            <li>שבלולי פיצה</li>
+            <li>מאפה תרד ופטה</li>
+            <li>פשטידות אישיות חתוכות לקוביות</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>🧀 פינגר פוד</h2>
+        <ul>
+            <li>מיני כריכוני גבינות וירקות</li>
+            <li>טורטיות מגולגלות עם גבינת שמנת וירקות</li>
+            <li>שיפודי קפרזה</li>
+            <li>קרקרים איכותיים עם גבינות קשות</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>🍇 מגש גבינות</h2>
+        <ul>
+            <li>גבינה בולגרית</li>
+            <li>גאודה</li>
+            <li>צ'דר</li>
+            <li>ברי</li>
+            <li>קממבר</li>
+            <li>ענבים, תאנים, אגוזים וקרקרים</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>🍰 קינוחים</h2>
+        <ul>
+            <li>בראוניז</li>
+            <li>עוגות שמרים אישיות</li>
+            <li>עוגיות חמאה</li>
+            <li>כדורי שוקולד</li>
+            <li>פבלובה אישית</li>
+            <li>עוגת גבינה אפויה ליום הולדת</li>
+            <li>מגשי פירות חתוכים</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h2>🥂 שתייה</h2>
+        <ul>
+            <li>מים קרים</li>
+            <li>לימונדה ביתית</li>
+            <li>סודה</li>
+            <li>תה קר</li>
+            <li>יין לבן ורוזה</li>
+            <li>קפה שחור ותה</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    ⚓ בתיאבון ובהנאה 🌊
+</footer>
+
+</body>
+</html>
